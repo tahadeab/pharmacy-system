@@ -1,0 +1,57 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="row g-4 mb-4">
+    <div class="col-md-4">
+        <div class="card border-0 shadow-sm p-3">
+            <h6 class="text-muted">Today's Sales</h6>
+            <h3 class="fw-bold">$0.00</h3>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card border-0 shadow-sm p-3 border-start border-danger border-4">
+            <h6 class="text-muted">Low Stock Alerts</h6>
+            <h3 class="fw-bold">0</h3>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card border-0 shadow-sm p-3">
+            <h6 class="text-muted">Processed Prescriptions</h6>
+            <h3 class="fw-bold">0</h3>
+        </div>
+    </div>
+</div>
+
+<div class="row g-4">
+    <div class="col-md-8">
+        <div class="card border-0 shadow-sm p-4">
+            <h5 class="mb-4">Recent Sales Invoices</h5>
+            <table class="table table-hover">
+                <thead>
+                    <tr>
+                        <th>Invoice #</th>
+                        <th>User</th>
+                        <th>Date</th>
+                        <th>Total</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td colspan="4" class="text-center text-muted">No recent sales</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card border-0 shadow-sm p-4">
+            <h5 class="mb-4">Quick Links</h5>
+            <div class="d-grid gap-2">
+                <a href="#" class="btn btn-outline-primary">Add Drug</a>
+                <a href="#" class="btn btn-outline-primary">Scan Prescription</a>
+                <a href="#" class="btn btn-outline-primary">Generate Daily Report</a>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

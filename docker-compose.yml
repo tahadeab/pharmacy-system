@@ -1,0 +1,28 @@
+version: '3.8'
+
+services:
+  db:
+    image: postgres:15
+    volumes:
+      - postgres_data:/var/lib/postgresql/data/
+    environment:
+      - POSTGRES_DB=pharmacy_db
+      - POSTGRES_USER=pharmacy_user
+      - POSTGRES_PASSWORD=pharmacy_pass
+
+  web:
+    build: .
+    command: python manage.py runserver 0.0.0.0:8000
+    volumes:
+      - .:/app
+    ports:
+      - "8000:8000"
+    environment:
+      - DEBUG=1
+      - DATABASE_URL=postgres://pharmacy_user:pharmacy_pass@db:5432/pharmacy_db
+      - SECRET_KEY=django-insecure-smart-pharmacy-v1-key
+    depends_on:
+      - db
+
+volumes:
+  postgres_data:
