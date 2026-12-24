@@ -2,6 +2,7 @@
 
 [![CI](https://github.com/tahadeab/pharmacy-system/actions/workflows/ci.yml/badge.svg)](https://github.com/tahadeab/pharmacy-system/actions/workflows/ci.yml)
 [![Docker Publish](https://github.com/tahadeab/pharmacy-system/actions/workflows/docker-publish.yml/badge.svg)](https://github.com/tahadeab/pharmacy-system/actions/workflows/docker-publish.yml)
+[![CodeQL](https://github.com/tahadeab/pharmacy-system/actions/workflows/codeql.yml/badge.svg)](https://github.com/tahadeab/pharmacy-system/actions/workflows/codeql.yml)
 
 A production-ready Pharmacy Management System with integrated Optical Character Recognition (OCR) for medical prescriptions.
 
