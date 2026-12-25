@@ -1,5 +1,7 @@
 # Smart Pharmacy Management System with Prescription OCR
 
+[![Release](https://img.shields.io/github/v/release/tahadeab/pharmacy-system?style=flat&logo=github)](https://github.com/tahadeab/pharmacy-system/releases/latest)
+
 [![CI](https://github.com/tahadeab/pharmacy-system/actions/workflows/ci.yml/badge.svg)](https://github.com/tahadeab/pharmacy-system/actions/workflows/ci.yml)
 [![Docker Publish](https://github.com/tahadeab/pharmacy-system/actions/workflows/docker-publish.yml/badge.svg)](https://github.com/tahadeab/pharmacy-system/actions/workflows/docker-publish.yml)
 [![CodeQL](https://github.com/tahadeab/pharmacy-system/actions/workflows/codeql.yml/badge.svg)](https://github.com/tahadeab/pharmacy-system/actions/workflows/codeql.yml)
