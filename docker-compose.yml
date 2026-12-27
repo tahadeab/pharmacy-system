@@ -6,9 +6,9 @@ services:
     volumes:
       - postgres_data:/var/lib/postgresql/data/
     environment:
-      - POSTGRES_DB=pharmacy_db
-      - POSTGRES_USER=pharmacy_user
-      - POSTGRES_PASSWORD=pharmacy_pass
+      - POSTGRES_DB=${POSTGRES_DB:-pharmacy_db}
+      - POSTGRES_USER=${POSTGRES_USER:-pharmacy_user}
+      - POSTGRES_PASSWORD=${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in a local .env file (see .env.example)}
 
   web:
     build: .
@@ -18,9 +18,9 @@ services:
     ports:
       - "8000:8000"
     environment:
-      - DEBUG=1
-      - DATABASE_URL=postgres://pharmacy_user:pharmacy_pass@db:5432/pharmacy_db
-      - SECRET_KEY=django-insecure-smart-pharmacy-v1-key
+      - DEBUG=${DEBUG:-1}
+      - DATABASE_URL=postgres://${POSTGRES_USER:-pharmacy_user}:${POSTGRES_PASSWORD}@db:5432/${POSTGRES_DB:-pharmacy_db}
+      - SECRET_KEY=${SECRET_KEY:?Set SECRET_KEY in a local .env file (see .env.example)}
     depends_on:
       - db
 
